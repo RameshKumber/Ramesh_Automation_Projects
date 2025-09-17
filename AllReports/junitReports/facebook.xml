@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="1" time="0.241953">
+    <testcase classname="Verify Amazon Page Functionalies" name="Verify Amazon Login Page Functionality" time="0.241953">
+        <system-out><![CDATA[When Enter Invalid email in the email textbox...............................skipped
+Then Click on Continue button...............................................skipped
+And Verify Invalid email address error message is Displayed.................skipped
+When Enter Valid Email in email textbox.....................................skipped
+Then Click on Continue button...............................................skipped
+And Verify Password is Incorrect Error Message is Displayed.................skipped
+When Enter valid emailid in email textbox...................................skipped
+Then Click on Continue button...............................................skipped
+And Enter valid password in password textbox................................skipped
+Then Verify User logged in Successfully.....................................skipped
+]]></system-out>
+    </testcase>
+</testsuite>

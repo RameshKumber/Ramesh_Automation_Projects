@@ -1,0 +1,144 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2025-09-16T18:22:54.408Z",
+        "line": 3,
+        "name": "Verify Amazon Login Page Functionality",
+        "description": "Given: Login into Amazon Page",
+        "id": "verify-amazon-page-functionalies;verify-amazon-login-page-functionality",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 4163000,
+              "status": "skipped"
+            },
+            "line": 7,
+            "name": "Enter Invalid email in the email textbox",
+            "match": {
+              "location": "AmazonLoginPageStepdefinition.enter_Invalid_email_in_the_email_textbox()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2114200,
+              "status": "skipped"
+            },
+            "line": 9,
+            "name": "Click on Continue button",
+            "match": {
+              "location": "AmazonLoginPageStepdefinition.click_on_Continue_button()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 1312600,
+              "status": "skipped"
+            },
+            "line": 11,
+            "name": "Verify Invalid email address error message is Displayed",
+            "match": {
+              "location": "AmazonLoginPageStepdefinition.verify_Invalid_email_address_error_message_is_Displayed()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2664900,
+              "status": "skipped"
+            },
+            "line": 13,
+            "name": "Enter Valid Email in email textbox",
+            "match": {
+              "location": "AmazonLoginPageStepdefinition.enter_Valid_Email_in_email_textbox()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2159800,
+              "status": "skipped"
+            },
+            "line": 15,
+            "name": "Click on Continue button",
+            "match": {
+              "location": "AmazonLoginPageStepdefinition.click_on_Continue_button()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 1703000,
+              "status": "skipped"
+            },
+            "line": 17,
+            "name": "Verify Password is Incorrect Error Message is Displayed",
+            "match": {
+              "location": "AmazonLoginPageStepdefinition.verify_Password_is_Incorrect_Error_Message_is_Displayed()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1635900,
+              "status": "skipped"
+            },
+            "line": 19,
+            "name": "Enter valid emailid in email textbox",
+            "match": {
+              "location": "AmazonLoginPageStepdefinition.enter_valid_emailid_in_email_textbox()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 1618300,
+              "status": "skipped"
+            },
+            "line": 21,
+            "name": "Click on Continue button",
+            "match": {
+              "location": "AmazonLoginPageStepdefinition.click_on_Continue_button()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 4150200,
+              "status": "skipped"
+            },
+            "line": 23,
+            "name": "Enter valid password in password textbox",
+            "match": {
+              "location": "AmazonLoginPageStepdefinition.enter_valid_password_in_password_textbox()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1507200,
+              "status": "skipped"
+            },
+            "line": 25,
+            "name": "Verify User logged in Successfully",
+            "match": {
+              "location": "AmazonLoginPageStepdefinition.verify_User_logged_in_Successfully()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "Verify Amazon Page Functionalies",
+    "description": "",
+    "id": "verify-amazon-page-functionalies",
+    "keyword": "Feature",
+    "uri": "file:/C:/Users/FCI/eclipse-workspace/CucumberFramework/src/test/resources/FeatureFiles/AmazonPage.feature",
+    "tags": []
+  }
+]
